@@ -1,5 +1,8 @@
 @import 'utilities.css';
 
+/* =========================
+   Base
+========================= */
 * {
   margin: 0;
   padding: 0;
@@ -13,6 +16,9 @@ body {
   color: #333;
 }
 
+/* =========================
+   Header / Nav
+========================= */
 header {
   background-color: #333;
   color: #fff;
@@ -25,6 +31,11 @@ header nav {
   align-items: center;
   max-width: 1000px;
   margin: 0 auto;
+  padding: 0 20px;
+}
+
+header nav h1 {
+  font-size: 1.25rem;
 }
 
 header nav ul {
@@ -41,6 +52,14 @@ header nav ul li a {
   text-decoration: none;
 }
 
+header nav ul li a:hover,
+header nav ul li a:focus {
+  text-decoration: underline;
+}
+
+/* =========================
+   Sections & Layout
+========================= */
 .section {
   padding: 40px 0;
   background-color: #fff;
@@ -57,19 +76,27 @@ h1, h2, h3 {
   margin-bottom: 20px;
 }
 
-.project-list, .experience-list, .publication-list {
+/* =========================
+   Lists & Cards
+========================= */
+.project-list,
+.experience-list,
+.publication-list {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 20px;
 }
 
-.project, .experience, .publication {
+.project,
+.experience,
+.publication {
   background-color: #eaeaea;
   padding: 20px;
   border-radius: 8px;
 }
 
-.project p, .publication p {
+.project p,
+.publication p {
   margin-bottom: 10px;
 }
 
@@ -78,6 +105,9 @@ h1, h2, h3 {
   margin-top: 10px;
 }
 
+/* =========================
+   Show More Button
+========================= */
 .show-more-button-container {
   text-align: center;
 }
@@ -92,21 +122,14 @@ h1, h2, h3 {
   border-radius: 4px;
 }
 
-.show-more-button:hover {
+.show-more-button:hover,
+.show-more-button:focus {
   background-color: #005bb5;
 }
 
-footer {
-  background-color: #333;
-  color: #fff;
-  padding: 20px 0;
-}
-
-footer a {
-  color: #fff;
-  text-decoration: none;
-}
-
+/* =========================
+   Publications Links
+========================= */
 .publication p {
   margin-top: 10px;
 }
@@ -116,6 +139,44 @@ footer a {
   text-decoration: none;
 }
 
-.publication p a:hover {
+.publication p a:hover,
+.publication p a:focus {
   text-decoration: underline;
+}
+
+/* =========================
+   Footer & Contact (Option 1)
+   — Make Contact section clearly visible
+========================= */
+footer,
+#contact {
+  background-color: #1f2937; /* dark navy/gray */
+  color: #ffffff;            /* white text for high contrast */
+}
+
+/* Ensure the section block inside footer doesn't pull the default white background */
+footer .section,
+#contact.section {
+  background-color: transparent;
+  margin: 0;          /* remove extra gap inside footer */
+  padding: 40px 0;    /* keep comfortable spacing */
+}
+
+/* Footer links & contact links */
+footer a,
+#contact a {
+  color: #60a5fa;             /* light blue accent */
+  text-decoration: none;
+}
+
+footer a:hover,
+footer a:focus,
+#contact a:hover,
+#contact a:focus {
+  text-decoration: underline;
+}
+
+/* Footer wrapper spacing */
+footer {
+  padding: 20px 0;
 }
