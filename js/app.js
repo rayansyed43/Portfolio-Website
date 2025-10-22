@@ -1,22 +1,25 @@
-$(document).ready(function(){
-$('.slider').slick({
-    arrows:false,
-    dots:true,
-    appendDots:'.slider-dots',
-    dotsClass:'dots'
-});
-
-
-let hamberger = document.querySelector('.hamberger');
-let times = document.querySelector('.times');
-let mobileNav = document.querySelector('.mobile-nav');
-
-hamberger.addEventListener('click', function(){
-  mobileNav.classList.add('open');  
-});
-
-times.addEventListener('click', function(){
-    mobileNav.classList.remove('open');  
-});
-
-});
+document.addEventListener('DOMContentLoaded', function() {
+    const showMoreButton = document.getElementById('showMoreProjectsBtn');
+    const projectList = document.querySelector('.project-list');
+    const projectItems = document.querySelectorAll('.project');
+  
+    let isExpanded = false;
+  
+    // Initially hide the 4th project
+    projectItems[3].style.display = 'none';
+  
+    showMoreButton.addEventListener('click', function() {
+      if (!isExpanded) {
+        // Show the 4th project
+        projectItems[3].style.display = 'block';
+        showMoreButton.textContent = 'Show Less Projects';
+      } else {
+        // Hide the 4th project
+        projectItems[3].style.display = 'none';
+        showMoreButton.textContent = 'Show More Projects';
+      }
+  
+      // Toggle the flag
+      isExpanded = !isExpanded;
+    });
+  });
