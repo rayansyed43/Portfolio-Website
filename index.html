@@ -2,132 +2,99 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Rayan Syed Portfolio">
-  <title>Rayan Syed | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d2d">
+  <meta name="description" content="Rayan Syed — Data Science graduate, machine learning practitioner and software engineer in New York City. Explore projects, research and experience.">
+  <title>Rayan Syed | Data Science &amp; Machine Learning</title>
   <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/app.js" defer></script>
 </head>
 <body>
-  <header>
-    <nav>
-      <h1>Rayan Syed</h1>
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#publications">Publications</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Rayan Syed, home"><span class="monogram">RS<span>.</span></span><span>Rayan Syed</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden>Menu <span aria-hidden="true">☰</span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#publications">Research</a><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </div>
     </nav>
   </header>
-
-  <section id="about" class="section">
-    <div class="container">
-      <h2>About Me</h2>
-      <p>Hi, I'm Rayan Syed, a Masters' student in Data Science at Pace University, passionate about AI, Data Science, and Software Engineering. I specialize in building intelligent solutions using a variety of programming languages and tools.</p>
-    </div>
-  </section>
-
-  <section id="experience" class="section">
-    <div class="container">
-      <h2>Experience</h2>
-      <div class="experience-list">
-        <div class="experience">
-          <h3>Software Engineer | GNYAN.AI</h3>
-          <div style="text-align: right;">
-            <p style="font-weight: bold;">July 2024</p>
-          </div>                    
-          <p>Worked on the DataScribe AI Assistant product, contributing to cataloging items in data warehouses.</p>
+  <main id="main">
+    <section class="hero" id="about" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow light"><span class="status-dot"></span> Based in New York City</p>
+          <h1 id="hero-title">Rayan Syed<span>.</span></h1>
+          <p class="hero-role">Data Science &amp;<br>Machine Learning</p>
+          <p class="hero-intro">I turn complex data into practical insights and build intelligent systems that address real-world problems. My work spans predictive analytics, applied machine learning, and generative AI.</p>
+          <p class="hero-degree">M.S. Data Science · Pace University · December 2026</p>
+          <div class="actions"><a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a><a class="button outline" href="#contact">Get in touch <span aria-hidden="true">↗</span></a></div>
+          <div class="social-inline"><a href="https://github.com/rayansyed43" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/syed-rayan-" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
         </div>
-        <div class="experience">
-          <h3>Software Engineer Intern | GNYAN.AI</h3>
-          <div style="display: flex; justify-content: flex-end;">
-            <p style="font-weight: bold;">October 2023 - June 2024</p>
-          </div>
-          <p>Designed a model that colorizes gray-scaled media and enhanced its quality up to 90%.</p>
-        </div>
-        <div class="experience">
-          <h3>AI/ML Engineer Intern | Edwisely</h3>
-          <div style="display: flex; justify-content: flex-end;">
-            <p style="font-weight: bold;">November 2023 - January 2024</p>
-          </div> 
-          <p>Developed a model to generate 100+ objective-type questions from a text corpus.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="projects" class="section">
-    <div class="container">
-      <h2>Projects</h2>
-      <div class="project-list">
-        <div class="project">
-          <h3>Gesture Recognized AI Control Environment (GRACE)</h3>
-          <p>Developed a gesture-recognition prototype that controls IoT appliances using hand gestures.</p>
-        </div>
-        <div class="project">
-          <h3>Automate Tracking Using IoT</h3>
-          <p>A website that provides crop, fertilizer, and seed recommendations, along with disease detection for crops.</p>
-        </div>
-        <div class="project">
-          <h3>Automated Objective-Type Question Generation</h3>
-          <p>Designed an ML-based tool that generates various objective-type questions from input text, improving e-learning automation.</p>
-        </div>
-        <div class="project">
-          <h3>MEDIA COLORIZER</h3>
-          <p>AI-powered tool that transforms grayscale images and videos into vibrant colors for film restoration, historical media enhancement, and artistic projects.</p>
-        </div>
-      </div>
-      <!-- Show More Projects Button -->
-      <div class="show-more-button-container">
-        <button id="showMoreProjectsBtn" class="show-more-button">Show More Projects</button>
-      </div>
-    </div>
-  </section>  
-
-  <section id="publications" class="section">
-    <div class="container">
-      <h2>Publications</h2>
-      <div class="publication-list">
-        <div class="publication">
-          <h3>Robust Autonomous Navigation With Lane Tracking</h3>
-          <div style="display: flex; justify-content: flex-end;">
-            <p style="font-weight: bold;">Published in IOSR-JCE Journal, August 2024</p>
-          </div>
-          <p><strong>Research Paper:</strong></p>
-          <p><a href="https://www.iosrjournals.org/iosr-jce/pages/26(4)Series-3.html" target="_blank">Read the publication here</a></p>
-        </div>
-        <div class="publication">
-          <h3>Automated Objective-Type Question Generation: A ML Model for Diverse Assessments</h3>
-          <div style="display: flex; justify-content: flex-end;">
-            <p style="font-weight: bold;">Published in TIJER Journal, August 2024</p>
-          </div>
-          <p><strong>Research Paper:</strong></p>
-          <p><a href="https://tijer.org/tijer/track.php?r_id=154359" target="_blank">Read the publication here</a></p>
-        </div>
-        <div class="publication">
-          <h3>AGVENTURE</h3>
-          <div style="display: flex; justify-content: flex-end;">
-            <p style="font-weight: bold;">Published in TIJER Journal, April 2023</p>
-          </div>
-          <p><strong>Research Paper:</strong></p>
-          <p><a href="https://www.tijer.org/tijer/track.php?r_id=102388" target="_blank">Read the publication here</a></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <section id="contact" class="section">
-      <div class="container">
-        <h2>Contact Me</h2>
-        <p>Email: <a href="mailto:sl30167n@pace.edu">sl30167n@pace.edu</a></p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/syed-rayan-">Syed Rayan</a></p>
-        <p>GitHub: <a href="https://github.com/rayansyed43">rayansyed43</a></p>
+        <aside class="hero-data" aria-label="Highlights from the UrbanFlow capstone">
+          <div class="data-top"><span>URBANFLOW / MASTER'S CAPSTONE</span><span class="signal">●</span></div>
+          <div class="metric-large">48.6M<span>+</span></div>
+          <p>NYC taxi pickups analyzed</p>
+          <div class="data-lines" aria-hidden="true"></div>
+          <div class="data-bottom"><div><strong>263</strong><span>Taxi zones</span></div><div><strong>5</strong><span>Forecast horizons</span></div></div>
+          <a href="#urbanflow" class="data-link">Read about UrbanFlow <span aria-hidden="true">↗</span></a>
+        </aside>
       </div>
     </section>
+    <section id="projects" class="section container">
+      <div class="section-heading"><div><p class="eyebrow">Selected work</p><h2>Projects</h2></div><p class="section-note">From urban forecasting and predictive modeling to applied AI and computer vision.</p></div>
+      <article id="urbanflow" class="featured">
+        <div class="featured-copy"><p class="eyebrow">Master's capstone · 2026</p><h3>UrbanFlow</h3><p class="project-subtitle">Spatiotemporal Urban Mobility Forecasting</p><p>Co-developed a system to forecast NYC taxi demand across 263 zones and five time horizons. Contributed to the literature review, experiments and analysis of LightGBM, GRU and graph neural network models.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>LightGBM</li><li>GRU</li><li>GNN</li><li>Time series</li></ul></div>
+        <div class="featured-visual"><p class="eyebrow light">Research workflow</p><div class="pipeline"><div><span>01</span><strong>Historical taxi demand</strong><small>Zone-level trip records</small></div><div><span>02</span><strong>Spatiotemporal features</strong><small>Temporal and spatial relationships</small></div><div><span>03</span><strong>Forecasting models</strong><small>LightGBM · GRU · GNN</small></div><div><span>04</span><strong>Evaluation</strong><small>Five prediction horizons</small></div></div></div>
+      </article>
+      <div class="project-toolbar"><div id="filters" class="filters" role="group" aria-label="Filter projects" hidden><button type="button" data-filter="all" aria-pressed="true">All projects</button><button type="button" data-filter="data" aria-pressed="false">Data science</button><button type="button" data-filter="ai" aria-pressed="false">Applied AI</button><button type="button" data-filter="vision" aria-pressed="false">Vision &amp; IoT</button></div><p class="result-count" id="project-count" aria-live="polite"></p></div>
+      <div class="project-grid" id="project-grid">
+        <article class="project-card" data-category="ai"><p class="project-type">NLP / EdTech</p><h3>Automated Objective-Type Question Generation</h3><p>Built an AI-assisted workflow that processes educational content and generates structured assessment questions, with iterative prompt refinement and output validation.</p><ul class="tags"><li>Python</li><li>OpenAI API</li><li>NLP</li></ul><a href="https://tijer.org/tijer/papers/TIJER2408008.pdf" target="_blank" rel="noopener noreferrer">Research paper ↗</a></article>
+        <article class="project-card" data-category="vision ai"><p class="project-type">Computer vision / IoT</p><h3>GRACE</h3><p>Gesture Recognized AI Control Environment. Classified five hand gestures using radar micro-Doppler features and CNNs, achieving approximately 95% accuracy and integrating predictions with IoT controls.</p><ul class="tags"><li>CNN</li><li>Radar</li><li>IoT</li></ul><p class="project-award">Hardware category award · EXPOGENIX 2024</p></article>
+        <article class="project-card" data-category="data"><p class="project-type">Predictive analytics</p><h3>Customer Churn Prediction</h3><p>Compared logistic regression, neural networks, random forests and XGBoost to predict customer churn, using feature engineering and accuracy, precision and recall for evaluation.</p><ul class="tags"><li>Classification</li><li>XGBoost</li><li>Feature engineering</li></ul><a href="https://github.com/rayansyed43/Customer-Churn-Prediction" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+        <article class="project-card" data-category="data ai"><p class="project-type">Agriculture / Applied ML</p><h3>AGVENTURE</h3><p>An agricultural decision-support platform providing crop, fertilizer and seed recommendations and crop disease detection, with a direct-to-consumer marketplace.</p><ul class="tags"><li>Recommendations</li><li>Disease detection</li></ul><a href="https://github.com/rayansyed43/Agventure" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+        <article class="project-card" data-category="vision"><p class="project-type">Computer vision / IoT</p><h3>Automate Tracking Using IoT</h3><p>Road lane detection prototype using Raspberry Pi and camera input to identify lane boundaries and road curvature, with lane departure warnings.</p><ul class="tags"><li>Computer vision</li><li>Raspberry Pi</li></ul><a href="https://github.com/rayansyed43/Automate-Tracking" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+        <article class="project-card" data-category="ai"><p class="project-type">Generative AI</p><h3>Imagify</h3><p>Text-to-image generation using a diffusion model and an Euler ancestral scheduler to transform text prompts into images.</p><ul class="tags"><li>Stable Diffusion</li><li>Python</li></ul><a href="https://github.com/rayansyed43/Imagify" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+        <article class="project-card" data-category="vision ai"><p class="project-type">Image restoration</p><h3>Media Colorizer</h3><p>Prototype for restoring and colorizing grayscale images and video with image enhancement and colorization models.</p><ul class="tags"><li>DeOldify</li><li>GFPGAN</li></ul></article>
+        <article class="project-card" data-category="ai"><p class="project-type">EdTech / Applied AI</p><h3>Co-pilot for Teachers</h3><p>Educational assistant designed to suggest customized lesson hooks for requested topics through a multi-model AI pipeline.</p><ul class="tags"><li>Applied AI</li><li>Education</li></ul><a href="https://github.com/rayansyed43/Co-pilot-for-teachers" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+        <article class="project-card" data-category="vision ai"><p class="project-type">Edge AI / IoT</p><h3>DROP IT</h3><p>AI-enabled waste segregation prototype using edge vision and connected sensors, with cloud monitoring for waste management.</p><ul class="tags"><li>Edge Impulse</li><li>ESP32</li><li>ThingsBoard</li></ul></article>
+        <article class="project-card" data-category="data ai"><p class="project-type">NLP / Classification</p><h3>Spam-Ham Detection</h3><p>Email classification project using bag-of-words features and a multinomial Naive Bayes classifier to distinguish spam from legitimate messages.</p><ul class="tags"><li>Naive Bayes</li><li>CountVectorizer</li></ul><a href="https://github.com/rayansyed43/Spam-Ham-Detection" target="_blank" rel="noopener noreferrer">View repository ↗</a></article>
+      </div>
+    </section>
+    <section id="experience" class="section tinted">
+      <div class="container"><div class="section-heading"><div><p class="eyebrow">Professional background</p><h2>Experience</h2></div><p class="section-note">Data preparation, workflow automation and AI application development.</p></div>
+        <div class="timeline">
+          <article class="timeline-item"><div class="timeline-date">Jul – Aug 2024<span>Hyderabad, India</span></div><div><h3>Software Engineer</h3><p class="org">GNYAN.AI</p><ul><li>Supported SQL-based ingestion, cleaning, transformation and validation for downstream analytical use.</li><li>Investigated inconsistent data, resolved processing issues and documented reliability improvements.</li></ul></div></article>
+          <article class="timeline-item"><div class="timeline-date">Oct 2023 – Jun 2024<span>Hyderabad, India</span></div><div><h3>Software Engineer Intern</h3><p class="org">GNYAN.AI</p><ul><li>Built Python preprocessing and automation workflows that reduced manual postprocessing effort by approximately 70%.</li><li>Processed and validated 2,000+ records, improving consistency and reducing repetitive handling.</li></ul></div></article>
+          <article class="timeline-item"><div class="timeline-date">Nov 2023 – Jan 2024<span>Hyderabad, India</span></div><div><h3>AI/ML Engineer Intern</h3><p class="org">Edwisely</p><ul><li>Integrated OpenAI APIs with Python and NLP workflows to generate 100+ assessment questions per document.</li><li>Iteratively tested and refined prompts and validated outputs, achieving reported accuracy above 97%.</li></ul></div></article>
+        </div>
+      </div>
+    </section>
+    <section id="education" class="section container">
+      <div class="section-heading"><div><p class="eyebrow">Academic foundation</p><h2>Education</h2></div></div>
+      <div class="education-grid">
+        <article class="education-card"><p class="eyebrow">December 2026 · New York City, NY</p><h3>Master of Science in Data Science</h3><p class="org">Pace University</p><p>Seidenberg School of Computer Science and Information Systems</p><div class="education-detail"><span><strong>3.90 / 4.00</strong>Final GPA</span><span><strong>Merit Scholarship</strong>Honors</span></div></article>
+        <article class="education-card"><p class="eyebrow">June 2024 · Hyderabad, India</p><h3>Bachelor of Engineering in Computer Science &amp; Engineering</h3><p class="org">Muffakham Jah College of Engineering and Technology</p><p>Concentration: Artificial Intelligence &amp; Data Science</p><div class="education-detail"><span><strong>8.49 / 10</strong>CGPA</span></div></article>
+      </div>
+      <div class="extras"><div><h3>Leadership</h3><p>Former Secretary, IEEE SMC MJCET</p></div><div><h3>Certification</h3><p>Pace University INSPIRE Program · March 2025</p></div></div>
+    </section>
+    <section id="skills" class="section tinted">
+      <div class="container"><div class="section-heading"><div><p class="eyebrow">Technical toolkit</p><h2>Skills</h2></div><p class="section-note">Tools and methods used across coursework, projects and professional experience.</p></div>
+      <div class="skill-grid"><article><h3>Programming &amp; data</h3><p>Python, SQL, R, Pandas, NumPy, EDA, statistical analysis, data cleaning, visualization</p></article><article><h3>Machine learning</h3><p>scikit-learn, XGBoost, feature engineering, model evaluation, predictive modeling, PCA (academic)</p></article><article><h3>AI &amp; NLP</h3><p>OpenAI API, generative AI, LLMs, natural language processing, prompt engineering</p></article><article><h3>Engineering &amp; reporting</h3><p>ETL fundamentals, validation, automation, Excel (intermediate), Power BI, Tableau, Git, Jupyter, AWS fundamentals</p></article></div>
+      </div>
+    </section>
+    <section id="publications" class="section container">
+      <div class="section-heading"><div><p class="eyebrow">Academic research</p><h2>Publications</h2></div><p class="section-note">Published research in applied machine learning and computer vision.</p></div>
+      <div class="papers">
+        <article><div><p class="eyebrow">TIJER Journal · August 2024</p><h3>Automated Objective-Type Question Generation: A ML Model for Diverse Assessments</h3><p>Syed Rayan, Nameera Nousheen, Maria Ashfaq Hussain</p><p>Automated generation and structured evaluation of assessment questions from educational text.</p></div><a class="paper-link" href="https://tijer.org/tijer/papers/TIJER2408008.pdf" target="_blank" rel="noopener noreferrer">Read paper ↗</a></article>
+        <article><div><p class="eyebrow">IOSR Journal of Computer Engineering · July–August 2024</p><h3>Robust Autonomous Navigation With Lane Tracking</h3><p>Syed Rayan, Mohammed Abdul Wali Farooqui, Mrs. Ayesha Mariyam</p><p>Computer vision for road lane tracking and a Raspberry Pi-based navigation prototype.</p></div><a class="paper-link" href="https://doi.org/10.9790/0661-2604033242" target="_blank" rel="noopener noreferrer">Read paper ↗</a></article>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="container footer-content"><div><p class="eyebrow light">Contact</p><h2>Let's connect.</h2><p>Interested in data science, machine learning or applied AI opportunities? I'd love to hear from you.</p><a class="email-link" href="mailto:rayansyed60@gmail.com">rayansyed60@gmail.com <span aria-hidden="true">↗</span></a></div><div class="footer-links"><a href="https://www.linkedin.com/in/syed-rayan-" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/rayansyed43" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><span>New York City, NY</span></div></div>
+    <div class="container footer-bottom"><span>© 2026 Rayan Syed</span><a href="#top">Back to top ↑</a></div>
   </footer>
-
-  <script src="./js/app.js"></script>
 </body>
 </html>
