@@ -24,26 +24,4 @@
       }
     });
   }
-  const filters = document.querySelector('#filters');
-  const count = document.querySelector('#project-count');
-  const cards = [...document.querySelectorAll('.project-card')];
-  if (filters && count && cards.length) {
-    filters.hidden = false;
-    function filterProjects(category) {
-      let visible = 0;
-      for (const card of cards) {
-        card.hidden = category !== 'all' && !card.dataset.category.split(' ').includes(category);
-        if (!card.hidden) visible++;
-      }
-      for (const button of filters.querySelectorAll('button')) {
-        button.setAttribute('aria-pressed', String(button.dataset.filter === category));
-      }
-      count.textContent = visible + (visible === 1 ? ' project' : ' projects');
-    }
-    filters.addEventListener('click', event => {
-      const button = event.target.closest('button[data-filter]');
-      if (button) filterProjects(button.dataset.filter);
-    });
-    filterProjects('all');
-  }
 })();
