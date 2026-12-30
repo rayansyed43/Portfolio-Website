@@ -1,24 +1,7 @@
-# Rayan Syed — Portfolio
+# Rayan Syed — Portfolio design 2
 
-Personal portfolio focusing on data science, machine learning, applied AI, research and software engineering.
+Alternative portfolio draft with a blue-and-white visual style and responsive sidebar navigation. Built with HTML, CSS and JavaScript.
 
-**Website:** https://www.rayansyed.com
+Open `index.html` or serve the repository with a static web server. The primary styles are in `css/style.css` and navigation behavior is in `js/app.js`.
 
-## Development
-
-The site is static HTML, CSS and JavaScript. No dependency installation or build command is needed.
-
-Run a local server from the repository root:
-
-```sh
-python3 -m http.server 8000
-```
-
-Open http://localhost:8000. The page supports mobile navigation and no-JavaScript reading. The existing CNAME is retained for GitHub Pages.
-
-## Content maintenance
-
-- Update professional details, project descriptions, and publication links in `index.html`.
-- Design and responsive layout are in `css/style.css`; shared accessibility/layout rules are in `css/utilities.css`.
-- Navigation behavior are in `js/app.js`.
-- Keep project claims consistent with the current resumes and verified research. The old portfolio's AGVENTURE publication entry has not been carried over because the journal record could not be independently verified; AGVENTURE remains listed as a project.
+This is a separate design draft; production is unchanged.
