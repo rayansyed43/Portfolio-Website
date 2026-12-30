@@ -55,6 +55,11 @@ p+ p{margin-top:.45rem}
 .timeline-date{font-size:.95rem;font-weight:650}
 .timeline-date span{display:block;font-size:.85rem;color:var(--muted);font-weight:400}
 .timeline-item h3{margin:0 0 6px}
+.company-heading h3{color:var(--accent-dark);font-size:clamp(1.3rem,2vw,1.75rem);margin:0 0 6px}
+.company-heading p{font-size:.9rem;color:var(--muted)}
+.company-role h4{font-size:clamp(1.2rem,2vw,1.6rem);letter-spacing:-.03em;font-weight:650;margin:0 0 5px}
+.role-date{font-size:.9rem;font-weight:600;color:var(--muted)}
+.company-role+.company-role{margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
 .timeline-item ul{margin:12px 0 0;padding-left:1.1rem}
 .timeline-item li+li{margin-top:5px}
 .experience-skills{padding-top:30px;border-top:1px solid var(--line)}
@@ -111,6 +116,7 @@ p+ p{margin-top:.45rem}
 
  .education-grid,.project-grid,.skill-grid{grid-template-columns:1fr}
  .timeline-item{grid-template-columns:1fr;gap:9px}
+ .company-group{gap:20px}
  .featured{grid-template-columns:1fr;margin-bottom:32px}
  .featured-visual{border-left:0;border-top:1px solid #53675a;padding:18px 0 0}
  .project-card{padding:20px 0 24px}
